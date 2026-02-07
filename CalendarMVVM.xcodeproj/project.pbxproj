@@ -9,6 +9,8 @@
 /* Begin PBXBuildFile section */
 		840BB7192E6C8643008DBEEF /* CalendarWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 840BB7032E6C8641008DBEEF /* CalendarWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		8410A0032F37F7D20004B6C1 /* .gitignore in Sources */ = {isa = PBXBuildFile; fileRef = 8410A0022F37F7D20004B6C1 /* .gitignore */; };
+		84DDC8952F37F95A003C2C32 /* LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 84DDC8942F37F95A003C2C32 /* LICENSE.txt */; };
+		84DDC9002F37F99A003C2C32 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 84DDC8FF2F37F99A003C2C32 /* README.md */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -55,6 +57,8 @@
 		84D822242E4F5CE600C672D7 /* CalendarMVVM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CalendarMVVM.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		84D822342E4F5CE700C672D7 /* CalendarMVVMTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CalendarMVVMTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		84D8223E2E4F5CE700C672D7 /* CalendarMVVMUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CalendarMVVMUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		84DDC8942F37F95A003C2C32 /* LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE.txt; sourceTree = "<group>"; };
+		84DDC8FF2F37F99A003C2C32 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -128,6 +132,8 @@
 		84D8221B2E4F5CE600C672D7 = {
 			isa = PBXGroup;
 			children = (
+				84DDC8FF2F37F99A003C2C32 /* README.md */,
+				84DDC8942F37F95A003C2C32 /* LICENSE.txt */,
 				8410A0022F37F7D20004B6C1 /* .gitignore */,
 				84D822262E4F5CE600C672D7 /* CalendarMVVM */,
 				84D822372E4F5CE700C672D7 /* CalendarMVVMTests */,
@@ -304,6 +310,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				84DDC9002F37F99A003C2C32 /* README.md in Resources */,
+				84DDC8952F37F95A003C2C32 /* LICENSE.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
